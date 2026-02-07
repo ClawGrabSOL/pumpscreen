@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pump Screener - DEX Token Tracker</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-left">
+            <a href="#" class="logo">
+                <img src="logo.png" alt="Pump Screener" class="logo-img">
+                <span class="logo-text">Pump Screener</span>
+            </a>
+            <div class="nav-links">
+                <a href="#" class="nav-link active" data-page="trending">Trending</a>
+                <a href="#" class="nav-link" data-page="about">About Us</a>
+            </div>
+        </div>
+        <div class="nav-right">
+            <div class="search-container">
+                <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <path d="M21 21l-4.35-4.35"></path>
+                </svg>
+                <input type="text" class="search-input" placeholder="Search tokens...">
+            </div>
+            <button class="connect-wallet" id="connect-wallet-btn">
+                <span class="wallet-text">Connect Wallet</span>
+            </button>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <!-- About Us Page -->
+        <div class="about-page" id="about-page" style="display: none;">
+            <div class="about-hero">
+                <img src="logo.png" alt="Pump Screener" class="about-logo">
+                <h1>The Future of DEX Tracking is <span class="highlight">Free</span></h1>
+                <p class="about-tagline">Pump Screener is here to replace the overpriced gatekeepers of crypto data.</p>
+            </div>
+
+            <div class="about-section">
+                <h2>🚫 Why We Built This</h2>
+                <p>Let's be real — <strong>DexScreener is a scam</strong>. They charge insane fees for basic features that should be free. Want to promote your token? Pay up. Want priority listing? Pay up. Want to remove a "scam" label they slapped on your legitimate project? You guessed it — pay up.</p>
+                <p>They've built a monopoly on DEX data and they're milking the community for every penny. Thousands of dollars just to get visibility? That's not how crypto should work.</p>
+            </div>
+
+            <div class="about-section">
+                <h2>💰 DexScreener's Ridiculous Pricing</h2>
+                <div class="price-comparison">
+                    <div class="price-card scam">
+                        <h3>DexScreener</h3>
+                        <ul>
+                            <li>❌ $300+ for token updates</li>
+                            <li>❌ $500+ for trending boost</li>
+                            <li>❌ $1000+ for banner ads</li>
+                            <li>❌ Hidden fees everywhere</li>
+                            <li>❌ Slow support (if any)</li>
+                            <li>❌ Arbitrary token removals</li>
+                        </ul>
+                        <div class="price-tag">💸 $$$$$</div>
+                    </div>
+                    <div class="price-card free">
+                        <h3>Pump Screener</h3>
+                        <ul>
+                            <li>✅ Free token listings</li>
+                            <li>✅ Free updates & changes</li>
+                            <li>✅ Free trending algorithm</li>
+                            <li>✅ Free promotion tools</li>
+                            <li>✅ Community-driven</li>
+                            <li>✅ Transparent & fair</li>
+                        </ul>
+                        <div class="price-tag free-tag">🆓 FREE</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="about-section">
+                <h2>🦅 What We Offer</h2>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <span class="feature-icon">📊</span>
+                        <h4>Real-Time Data</h4>
+                        <p>Live price feeds, volume, liquidity, and market cap across all major DEXs.</p>
+                    </div>
+                    <div class="feature-card">
+                        <span class="feature-icon">🔗</span>
+                        <h4>Multi-Chain</h4>
+                        <p>Solana, Ethereum, Base, BSC — all chains, one platform, zero fees.</p>
+                    </div>
+                    <div class="feature-card">
+                        <span class="feature-icon">💸</span>
+                        <h4>Free Trading</h4>
+                        <p>Connect your wallet and swap directly. No middleman fees.</p>
+                    </div>
+                    <div class="feature-card">
+                        <span class="feature-icon">🚀</span>
+                        <h4>Fair Trending</h4>
+                        <p>Trending based on actual metrics, not who paid the most.</p>
+                    </div>
+                    <div class="feature-card">
+                        <span class="feature-icon">🛡️</span>
+                        <h4>No Extortion</h4>
+                        <p>We don't hold your token hostage for money. Period.</p>
+                    </div>
+                    <div class="feature-card">
+                        <span class="feature-icon">👥</span>
+                        <h4>Community First</h4>
+                        <p>Built by degens, for degens. We're on your side.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="about-section">
+                <h2>🎯 Our Mission</h2>
+                <p>Crypto was supposed to be about decentralization and open access. Somewhere along the way, platforms like DexScreener forgot that. They became the very gatekeepers we were trying to escape.</p>
+                <p><strong>Pump Screener is different.</strong> We believe everyone deserves equal access to market data. Whether you're launching a memecoin or tracking your favorite degen plays, you shouldn't have to pay hundreds of dollars for basic information.</p>
+                <p>This is crypto. Data should be free. Trading should be fair. And no one should be able to extort you for visibility.</p>
+            </div>
+
+            <div class="about-cta">
+                <h2>Ready to ditch the scammers?</h2>
+                <p>Join Pump Screener today. It's free. It always will be.</p>
+                <button class="cta-btn" onclick="switchPage('trending')">Start Tracking →</button>
+            </div>
+        </div>
+
+        <!-- Trending Page -->
+        <div class="trending-page" id="trending-page">
+        <div class="filters">
+            <div class="chain-filters">
+                <button class="chain-btn active" data-chain="all">All Chains</button>
+                <button class="chain-btn" data-chain="solana">
+                    <img src="https://cryptologos.cc/logos/solana-sol-logo.png" alt="SOL" class="chain-icon">
+                    Solana
+                </button>
+                <button class="chain-btn" data-chain="ethereum">
+                    <img src="https://cryptologos.cc/logos/ethereum-eth-logo.png" alt="ETH" class="chain-icon">
+                    Ethereum
+                </button>
+                <button class="chain-btn" data-chain="base">
+                    <img src="https://avatars.githubusercontent.com/u/108554348" alt="BASE" class="chain-icon">
+                    Base
+                </button>
+                <button class="chain-btn" data-chain="bsc">
+                    <img src="https://cryptologos.cc/logos/bnb-bnb-logo.png" alt="BNB" class="chain-icon">
+                    BSC
+                </button>
+            </div>
+            <div class="time-filters">
+                <button class="time-btn" data-time="5m">5m</button>
+                <button class="time-btn" data-time="1h">1h</button>
+                <button class="time-btn active" data-time="6h">6h</button>
+                <button class="time-btn" data-time="24h">24h</button>
+            </div>
+        </div>
+
+        <div class="table-container">
+            <table class="token-table">
+                <thead>
+                    <tr>
+                        <th class="col-rank">#</th>
+                        <th class="col-token">Token</th>
+                        <th class="col-price">Price</th>
+                        <th class="col-age">Age</th>
+                        <th class="col-txns">Txns</th>
+                        <th class="col-volume">Volume</th>
+                        <th class="col-makers">Makers</th>
+                        <th class="col-change">5m</th>
+                        <th class="col-change">1h</th>
+                        <th class="col-change">6h</th>
+                        <th class="col-change">24h</th>
+                        <th class="col-liquidity">Liquidity</th>
+                        <th class="col-mcap">MCap</th>
+                        <th class="col-action">Action</th>
+                    </tr>
+                </thead>
+                <tbody id="token-tbody">
+                    <!-- Tokens will be injected here -->
+                </tbody>
+            </table>
+        </div>
+
+        <div class="pagination">
+            <button class="page-btn" disabled>&lt; Prev</button>
+            <span class="page-info">Page 1 of 10</span>
+            <button class="page-btn">Next &gt;</button>
+        </div>
+        </div><!-- end trending-page -->
+    </main>
+
+    <!-- Wallet Modal -->
+    <div class="modal-overlay" id="wallet-modal">
+        <div class="modal">
+            <div class="modal-header">
+                <h3>Connect Wallet</h3>
+                <button class="modal-close" onclick="closeWalletModal()">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="wallet-options" id="wallet-options">
+                    <!-- Wallet options injected by JS -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Buy Modal -->
+    <div class="modal-overlay" id="buy-modal">
+        <div class="modal">
+            <div class="modal-header">
+                <h3>Buy Token</h3>
+                <button class="modal-close" onclick="closeModal()">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="token-info-modal">
+                    <img src="" alt="" class="modal-token-img" id="modal-token-img">
+                    <div>
+                        <h4 id="modal-token-name">Token Name</h4>
+                        <p id="modal-token-symbol">SYMBOL</p>
+                    </div>
+                </div>
+                <div class="swap-container">
+                    <div class="swap-input-group">
+                        <label>You Pay</label>
+                        <div class="swap-input">
+                            <input type="number" placeholder="0.0" id="pay-amount">
+                            <select id="pay-token">
+                                <option value="SOL">SOL</option>
+                                <option value="ETH">ETH</option>
+                                <option value="USDC">USDC</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="swap-arrow">↓</div>
+                    <div class="swap-input-group">
+                        <label>You Receive</label>
+                        <div class="swap-input">
+                            <input type="number" placeholder="0.0" id="receive-amount" readonly>
+                            <span class="receive-token" id="receive-token">TOKEN</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="swap-details">
+                    <div class="detail-row">
+                        <span>Rate</span>
+                        <span id="swap-rate">1 SOL = 0 TOKEN</span>
+                    </div>
+                    <div class="detail-row">
+                        <span>Slippage</span>
+                        <span>1.0%</span>
+                    </div>
+                    <div class="detail-row">
+                        <span>Network Fee</span>
+                        <span>~$0.01</span>
+                    </div>
+                </div>
+                <button class="swap-btn">Swap</button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <p>© 2026 Pump Screener. Track and trade DEX tokens.</p>
+            <div class="footer-links">
+                <a href="#">Docs</a>
+                <a href="#">Twitter</a>
+                <a href="#">Discord</a>
+                <a href="#">Telegram</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
